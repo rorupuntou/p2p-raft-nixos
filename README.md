@@ -20,3 +20,4 @@ services.p2p-raft = {
   rpcPort = 9933;
   rateLimit = "10/second";
 };
+# p2p-raft-nixos
